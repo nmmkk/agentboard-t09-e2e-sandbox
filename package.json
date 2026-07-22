@@ -1,0 +1,9 @@
+{
+  "name": "agentboard-t09-e2e-sandbox",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "test": "node --test"
+  }
+}
