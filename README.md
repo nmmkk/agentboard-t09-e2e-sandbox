@@ -7,3 +7,7 @@ Disposable public repository for verifying AgentBoard's UI-driven Claude workflo
 ```text
 node --test
 ```
+
+## Greeting behavior
+
+`greeting.js` exports a `greeting(name)` function that returns `Hello, <name>!` for a provided name.
